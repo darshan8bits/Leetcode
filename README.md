@@ -6,6 +6,7 @@ Created using [LeetHub v3](https://github.com/raphaelheinz/LeetHub-3.0)
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/darshan8bits/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/darshan8bits/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/darshan8bits/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
@@ -19,9 +20,14 @@ Created using [LeetHub v3](https://github.com/raphaelheinz/LeetHub-3.0)
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/darshan8bits/Leetcode/tree/master/0088-merge-sorted-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/darshan8bits/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/darshan8bits/Leetcode/tree/master/0152-maximum-product-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/darshan8bits/Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
