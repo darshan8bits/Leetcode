@@ -9,6 +9,7 @@ Created using [LeetHub v3](https://github.com/raphaelheinz/LeetHub-3.0)
 | [0088-merge-sorted-array](https://github.com/darshan8bits/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/darshan8bits/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0493-reverse-pairs](https://github.com/darshan8bits/Leetcode/tree/master/0493-reverse-pairs) |
+| [0904-fruit-into-baskets](https://github.com/darshan8bits/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/darshan8bits/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/darshan8bits/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/darshan8bits/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -66,6 +67,7 @@ Created using [LeetHub v3](https://github.com/raphaelheinz/LeetHub-3.0)
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/darshan8bits/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/darshan8bits/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/darshan8bits/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/darshan8bits/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
@@ -77,6 +79,7 @@ Created using [LeetHub v3](https://github.com/raphaelheinz/LeetHub-3.0)
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/darshan8bits/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/darshan8bits/Leetcode/tree/master/0904-fruit-into-baskets) |
 ## String
 |  |
 | ------- |
